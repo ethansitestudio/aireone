@@ -1,0 +1,11 @@
+ErrorDocument 404 /404.html
+Redirect 301 /locations/toronto-markham-richmond-hill-vaughn/ /locations/toronto-markham-richmond-hill-vaughan-scarborough/
+Redirect 301 /locations/newmarket/ /locations/newmarket-aurora-keswick-stouffville-king-city/
+Redirect 301 /locations/hamilton-burlington-oakville/ /locations/hamilton-burlington-oakville-st-catharines/
+Redirect 301 /locations/kitchener-cambridge-guelph/ /locations/kitchener-cambridge-guelph-waterloo/
+Redirect 301 /locations/durham-region/ /locations/durham-whitby-oshawa-ajax-pickering/
+Redirect 301 /product-groups/tankless-water-heaters/ /tankless-water-heater/
+Redirect 301 /product-groups/heat-pumps/ /heat-pump/
+Redirect 301 /product-groups/ductless-split-systems/ /ductless/
+Redirect 301 /government-rebates/ /promotions-offers/
+Redirect 301 /heating-cooling-services-toronto-ontario/ /services/
